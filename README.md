@@ -1,12 +1,11 @@
 # ⭐ Awesome Stars
 
-> 个人 GitHub Star 项目分类索引，共收录 **87** 个项目，按 Star 数从高到低排序。
+> 个人 GitHub Star 项目分类索引，共收录 **80** 个项目，按 Star 数从高到低排序。
 
 ## 📑 目录
 
 - [🤖 AI / 大模型与工具](#-ai--大模型与工具)
-- [🎮 游戏、模拟器与静态重编译](#-游戏模拟器与静态重编译)
-  - [静态重编译与原生移植](#静态重编译与原生移植)
+- [🎮 游戏与模拟器](#-游戏与模拟器)
   - [模拟器、驱动与固件](#模拟器驱动与固件)
   - [游戏工具、串流、私服与 Mod](#游戏工具串流私服与-mod)
 - [📺 动漫、漫画、阅读与影音娱乐](#-动漫漫画阅读与影音娱乐)
@@ -49,44 +48,9 @@
 - [**RT15548/LittleWhiteBox**](https://github.com/RT15548/LittleWhiteBox) ![Stars](https://img.shields.io/github/stars/RT15548/LittleWhiteBox?style=flat-square&label=stars&color=f59e0b)
   > SillyTavern 酒馆的多功能辅助增强扩展（小白盒）。
 
-- [**izscc/AIstudio-zh**](https://github.com/izscc/AIstudio-zh) ![Stars](https://img.shields.io/github/stars/izscc/AIstudio-zh?style=flat-square&label=stars&color=f59e0b)
-  > Google AI Studio 网页端中文汉化用户脚本。
-
 ---
 
-## 🎮 游戏、模拟器与静态重编译
-
-### 静态重编译与原生移植
-
-- [**valentderah/totk-pc-recomp**](https://github.com/valentderah/totk-pc-recomp) ![Stars](https://img.shields.io/github/stars/valentderah/totk-pc-recomp?style=flat-square&label=stars&color=f59e0b)
-  > 《塞尔达传说：王国之泪》原生静态重编译至 Windows 与 Linux x86-64 平台，采用 Vulkan 渲染器（不包含游戏文件）。
-
-- [**Zelda64Recomp/Zelda64Recomp**](https://github.com/Zelda64Recomp/Zelda64Recomp) ![Stars](https://img.shields.io/github/stars/Zelda64Recomp/Zelda64Recomp?style=flat-square&label=stars&color=f59e0b)
-  > 《塞尔达传说：梅祖拉的假面》（及后续《时之笛》）的 PC（Windows / Linux / Mac）原生静态重编译项目。
-
-- [**hedge-dev/UnleashedRecomp**](https://github.com/hedge-dev/UnleashedRecomp) ![Stars](https://img.shields.io/github/stars/hedge-dev/UnleashedRecomp?style=flat-square&label=stars&color=f59e0b)
-  > 通过静态重编译技术将 Xbox 360 版《索尼克：释放》非官方移植到 PC 平台的项目。
-
-- [**Revivedx/SavageWindRecomp**](https://github.com/Revivedx/SavageWindRecomp) ![Stars](https://img.shields.io/github/stars/Revivedx/SavageWindRecomp?style=flat-square&label=stars&color=f59e0b)
-  > 开发中的《塞尔达传说：旷野之息》（Switch v1.9.0）Windows 与 Linux 原生静态重编译项目，需自备游戏文件，不包含任何游戏本体、密钥或提取工具。
-
-- [**deadinside28/bloodborne_pc**](https://github.com/deadinside28/bloodborne_pc) ![Stars](https://img.shields.io/github/stars/deadinside28/bloodborne_pc?style=flat-square&label=stars&color=f59e0b)
-  > 《血源诅咒》（v1.09）在 Linux 与 Windows 上原生运行项目：直接运行游戏 x86-64 代码并将 GPU 指令转译至 Vulkan，支持 FSR 4 / DLSS 与联机合作（BBSC），需自备游戏镜像。
-
-- [**peiikai/LASRecomp**](https://github.com/peiikai/LASRecomp) ![Stars](https://img.shields.io/github/stars/peiikai/LASRecomp?style=flat-square&label=stars&color=f59e0b)
-  > 《塞尔达传说：织梦岛》（Switch 版）跨平台静态重编译，支持原生运行于 macOS、Windows、Linux、iOS 和 Android。
-
-- [**mamcjr/BOTWRecompAndroid**](https://github.com/mamcjr/BOTWRecompAndroid) ![Stars](https://img.shields.io/github/stars/mamcjr/BOTWRecompAndroid?style=flat-square&label=stars&color=f59e0b)
-  > 《塞尔达传说：旷野之息》（Switch 1.0.0 / 1.6.0 / 1.8.2）Android 静态重编译项目（不包含游戏文件）。
-
-- [**kuraeow/ultratears**](https://github.com/kuraeow/ultratears) ![Stars](https://img.shields.io/github/stars/kuraeow/ultratears?style=flat-square&label=stars&color=f59e0b)
-  > 《塞尔达传说：王国之泪》1.4.3 版本的非官方 PC 与 Steam Deck 原生静态重编译移植版，需使用玩家自行提取的游戏文件在本地构建。
-
-- [**Nycolazs/LASRecomp-Android-Plus**](https://github.com/Nycolazs/LASRecomp-Android-Plus) ![Stars](https://img.shields.io/github/stars/Nycolazs/LASRecomp-Android-Plus?style=flat-square&label=stars&color=f59e0b)
-  > 《塞尔达传说：织梦岛》（Switch 版）Android 原生 ARM64 静态重编译增强版，支持触控操作、60fps 插帧，可直接在手机上用自有游戏文件配置。
-
-- [**Cateners/gardendless-android**](https://github.com/Cateners/gardendless-android) ![Stars](https://img.shields.io/github/stars/Cateners/gardendless-android?style=flat-square&label=stars&color=f59e0b)
-  > 《植物大战僵尸 2》Gardendless 改版的 Android 移植版。
+## 🎮 游戏与模拟器
 
 ### 模拟器、驱动与固件
 
@@ -96,14 +60,11 @@
 - [**THZoria/NX_Firmware**](https://github.com/THZoria/NX_Firmware) ![Stars](https://img.shields.io/github/stars/THZoria/NX_Firmware?style=flat-square&label=stars&color=f59e0b)
   > Nintendo Switch 系统固件文件归档仓库。
 
-- [**dezem/SAK**](https://github.com/dezem/SAK) ![Stars](https://img.shields.io/github/stars/dezem/SAK?style=flat-square&label=stars&color=f59e0b) `[Archived]`
-  > Switch Army Knife (SAK)，Nintendo Switch 常用文件格式转换与处理工具箱。
-
 - [**libretro/glsl-shaders**](https://github.com/libretro/glsl-shaders) ![Stars](https://img.shields.io/github/stars/libretro/glsl-shaders?style=flat-square&label=stars&color=f59e0b)
   > 由 libretro 通用着色器库手工转换而来的 GLSL 着色器合集，解决部分着色器无法通过 cg2glsl 脚本自动转换的问题。
 
-- [**Weiss-UltimateSavior/Tyranor-Next**](https://github.com/Weiss-UltimateSavior/Tyranor-Next) ![Stars](https://img.shields.io/github/stars/Weiss-UltimateSavior/Tyranor-Next?style=flat-square&label=stars&color=f59e0b)
-  > 多引擎视觉小说（Galgame）Android 模拟器。支持 Kirikiri / ONScripter / Tyrano / Artemis / Siglus / BGI / CMVS / MAGES. / Ruffle / FVP / AliceSoft System 3.x-4 / SystemNNN / Ren'Py / RPG Maker / YU-RIS / LiveMaker / CatSystem2 多引擎运行环境，可识别和启动多类游戏，提供游戏管理、画面超分、游玩同步、时长记录、封面刮削、存档镜像、引擎调节、解封包工具、第三方模块开发等一体化体验。
+- [**SIRENA-Core/Tyranor-Next**](https://github.com/SIRENA-Core/Tyranor-Next) ![Stars](https://img.shields.io/github/stars/SIRENA-Core/Tyranor-Next?style=flat-square&label=stars&color=f59e0b)
+  > 多引擎视觉小说（Galgame）Android 模拟器。支持 Kirikiri / ONScripter / Tyrano / Artemis / Siglus / BGI / CMVS / MAGES. / Ruffle / FVP / AliceSoft System 3.x-4 / SystemNNN / Ren'Py / RPG Maker / YU-RIS / LiveMaker / CatSystem2 / ShiinaRio / EasyRPG 多引擎运行环境，可识别和启动多类游戏，提供游戏管理、画面超分、游玩同步、时长记录、封面刮削、存档镜像、引擎调节、解封包工具、第三方模块开发等一体化体验。
 
 - [**Duimon/Duimon-Mega-Bezel**](https://github.com/Duimon/Duimon-Mega-Bezel) ![Stars](https://img.shields.io/github/stars/Duimon/Duimon-Mega-Bezel?style=flat-square&label=stars&color=f59e0b)
   > 专为 HSM Reflection Shader 打造的 4K 游戏主机边框与背景图形素材。
@@ -116,6 +77,9 @@
 - [**HMCL-dev/HMCL**](https://github.com/HMCL-dev/HMCL) ![Stars](https://img.shields.io/github/stars/HMCL-dev/HMCL?style=flat-square&label=stars&color=f59e0b)
   > 一款多功能、跨平台且广受欢迎的 Minecraft（我的世界）启动器。
 
+- [**AssetRipper/AssetRipper**](https://github.com/AssetRipper/AssetRipper) ![Stars](https://img.shields.io/github/stars/AssetRipper/AssetRipper?style=flat-square&label=stars&color=f59e0b)
+  > 基于 C# 开发的 Unity 游戏资源文件分析与提取图形界面工具。
+
 - [**ClassicOldSong/moonlight-android**](https://github.com/ClassicOldSong/moonlight-android) ![Stars](https://img.shields.io/github/stars/ClassicOldSong/moonlight-android?style=flat-square&label=stars&color=f59e0b)
   > Android 平台的 GameStream / Moonlight 远程游戏串流客户端。
 
@@ -124,6 +88,9 @@
 
 - [**Fldicoahkiin/SteamCloudFileManager**](https://github.com/Fldicoahkiin/SteamCloudFileManager) ![Stars](https://img.shields.io/github/stars/Fldicoahkiin/SteamCloudFileManager?style=flat-square&label=stars&color=f59e0b)
   > 基于 Rust 开发的跨平台 Steam 云存档 GUI 管理工具，以树状视图展示云端文件，支持下载、上传与删除操作。
+
+- [**Cateners/gardendless-android**](https://github.com/Cateners/gardendless-android) ![Stars](https://img.shields.io/github/stars/Cateners/gardendless-android?style=flat-square&label=stars&color=f59e0b)
+  > 《植物大战僵尸 2》Gardendless 改版的 Android 移植版。
 
 - [**dubstream3/MikuSB**](https://github.com/dubstream3/MikuSB) ![Stars](https://img.shields.io/github/stars/dubstream3/MikuSB?style=flat-square&label=stars&color=f59e0b)
   > 基于 C#/.NET 的开源研究型服务端模拟器，用于本地协议与网络通信实验。
@@ -134,6 +101,9 @@
 
 - [**Predidit/Kazumi**](https://github.com/Predidit/Kazumi) ![Stars](https://img.shields.io/github/stars/Predidit/Kazumi?style=flat-square&label=stars&color=f59e0b)
   > 基于自定义规则的番剧采集 APP，支持流媒体在线观看、弹幕与实时超分辨率。
+
+- [**RSSNext/Folo**](https://github.com/RSSNext/Folo) ![Stars](https://img.shields.io/github/stars/RSSNext/Folo?style=flat-square&label=stars&color=f59e0b)
+  > Folo：支持 AI 能力的现代开源 RSS 阅读器。
 
 - [**readest/readest**](https://github.com/readest/readest) ![Stars](https://img.shields.io/github/stars/readest/readest?style=flat-square&label=stars&color=f59e0b)
   > 面向深度阅读者的现代跨平台电子书阅读器，功能丰富且支持多端无缝同步。
@@ -318,6 +288,12 @@
 
 ## 🛠️ 开发、运维与软件工具
 
+- [**astral-sh/uv**](https://github.com/astral-sh/uv) ![Stars](https://img.shields.io/github/stars/astral-sh/uv?style=flat-square&label=stars&color=f59e0b)
+  > 使用 Rust 编写的极速 Python 包管理与项目管理工具。
+
 - [**zam1024t/LocalizedMenu**](https://github.com/zam1024t/LocalizedMenu) ![Stars](https://img.shields.io/github/stars/zam1024t/LocalizedMenu?style=flat-square&label=stars&color=f59e0b)
   > Sublime Text 2/3/4 菜单与界面多语言本地化汉化插件，支持简体中文、繁体中文等十余种语言。
+
+- [**TakWolf/aseprite-universal-pixel-theme**](https://github.com/TakWolf/aseprite-universal-pixel-theme) ![Stars](https://img.shields.io/github/stars/TakWolf/aseprite-universal-pixel-theme?style=flat-square&label=stars&color=f59e0b)
+  > 适用于 Aseprite 的多语言像素主题扩展，保留默认主题外观。
 
