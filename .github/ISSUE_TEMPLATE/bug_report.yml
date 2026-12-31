@@ -1,0 +1,18 @@
+name: 链接失效 / 勘误反馈
+description: 反馈失效链接、已归档仓库或分类错误
+labels: ["bug"]
+body:
+  - type: input
+    id: item
+    attributes:
+      label: 涉及条目
+      placeholder: 项目名称或链接
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 问题说明
+      description: 说明具体问题（如链接 404、已归档、描述过时等）
+    validations:
+      required: true
